@@ -1,0 +1,59 @@
+[Sample 1]
+Question: Which threat scenarios are most relevant to Zero-trust architectures in hybrid cloud environments?
+Prediction: Zero-trust architectures in hybrid cloud environments face several key threat scenarios including lateral movement attacks where compromised credentials allow attackers to move between on-premises and cloud resources, API security vulnerabilities at integration points, misconfigured identity federation between environments, and data exfiltration through legitimate-looking traffic patterns that bypass traditional perimeter controls.
+Ground Truth: The most relevant threat scenarios include insider threats exploiting excessive privileges, supply chain attacks targeting third-party integrations, credential theft and session hijacking across cloud boundaries, and advanced persistent threats that leverage the complexity of hybrid environments to maintain persistence.
+--------------------------------------------------
+
+[Sample 2]
+Question: How does network segmentation help prevent lateral movement in enterprise networks?
+Prediction: Network segmentation creates isolated zones within an enterprise network, limiting an attacker's ability to move freely after initial compromise. By implementing VLANs, firewalls between segments, and strict access controls, organizations can contain breaches to specific network areas and prevent attackers from reaching critical assets even if they gain initial foothold.
+Ground Truth: Network segmentation divides the network into smaller, isolated segments with controlled access between them. This limits lateral movement by requiring attackers to breach multiple security boundaries, increases visibility into east-west traffic, and reduces the attack surface by isolating sensitive systems.
+--------------------------------------------------
+
+[Sample 3]
+Question: What are the key components of a robust incident response plan?
+Prediction: A robust incident response plan includes preparation with defined roles and communication channels, identification procedures for detecting and classifying incidents, containment strategies to limit damage, eradication steps to remove threats, recovery processes to restore operations, and lessons learned documentation for continuous improvement.
+Ground Truth: Key components include incident classification criteria, escalation procedures, communication protocols for internal and external stakeholders, evidence preservation guidelines, recovery procedures, and post-incident review processes to improve future response capabilities.
+--------------------------------------------------
+
+[Sample 4]
+Question: Explain the differences between symmetric and asymmetric encryption.
+Prediction: Symmetric encryption uses a single shared key for both encryption and decryption, offering faster performance but requiring secure key distribution. Asymmetric encryption uses a public-private key pair where the public key encrypts and the private key decrypts, solving the key distribution problem but with higher computational overhead.
+Ground Truth: Symmetric encryption uses one key for both operations and is faster but has key distribution challenges. Asymmetric encryption uses mathematically related key pairs, enabling secure communication without prior key exchange, commonly used for digital signatures and secure key exchange protocols.
+--------------------------------------------------
+
+[Sample 5]
+Question: What security measures should be implemented for API endpoints?
+Prediction: API security measures should include authentication via OAuth 2.0 or API keys, rate limiting to prevent abuse, input validation to prevent injection attacks, TLS encryption for data in transit, proper error handling that doesn't leak sensitive information, and logging of all API access for audit purposes.
+Ground Truth: Essential measures include strong authentication and authorization, input validation and sanitization, rate limiting and throttling, encryption of data in transit and at rest, comprehensive logging and monitoring, and regular security testing including penetration testing.
+--------------------------------------------------
+
+[Sample 6]
+Question: How do honeypots contribute to threat intelligence gathering?
+Prediction: Honeypots are decoy systems designed to attract attackers, allowing security teams to observe attack techniques, collect malware samples, identify attacker TTPs, and gather indicators of compromise without risking production systems. This intelligence helps improve defensive measures and understand emerging threats.
+Ground Truth: Honeypots serve as early warning systems and intelligence gathering tools by attracting attackers to fake targets, enabling observation of attack methodologies, collection of malware for analysis, and identification of new attack vectors before they impact real systems.
+--------------------------------------------------
+
+[Sample 7]
+Question: What is the principle of least privilege and why is it important?
+Prediction: The principle of least privilege states that users and systems should only have the minimum access rights necessary to perform their functions. This limits the potential damage from compromised accounts, reduces the attack surface, and helps maintain compliance with security frameworks.
+Ground Truth: Least privilege ensures entities receive only the permissions essential for their tasks, minimizing potential damage from accidents or attacks, reducing the attack surface, simplifying auditing, and supporting regulatory compliance requirements.
+--------------------------------------------------
+
+[Sample 8]
+Question: Describe common techniques used in social engineering attacks.
+Prediction: Social engineering techniques include phishing emails that impersonate trusted entities, pretexting where attackers create false scenarios to extract information, baiting with malicious USB drives, tailgating to gain physical access, and vishing through phone calls to manipulate victims into revealing sensitive data.
+Ground Truth: Common techniques encompass phishing and spear-phishing, pretexting with fabricated scenarios, baiting with infected media, quid pro quo offers, tailgating for physical access, and voice-based vishing attacks targeting human trust and helpfulness.
+--------------------------------------------------
+
+[Sample 9]
+Question: What role does SIEM play in security operations?
+Prediction: SIEM (Security Information and Event Management) aggregates and correlates log data from multiple sources across the network, enabling real-time threat detection through rule-based and behavioral analysis, supporting incident investigation with centralized data, and providing compliance reporting capabilities.
+Ground Truth: SIEM systems collect and analyze security data from across the organization, provide real-time alerting on potential threats, support forensic investigation through log correlation, enable compliance reporting, and help security teams identify patterns indicative of attacks.
+--------------------------------------------------
+
+[Sample 10]
+Question: How can organizations protect against ransomware attacks?
+Prediction: Ransomware protection requires a multi-layered approach including regular offline backups, employee security awareness training, endpoint detection and response tools, network segmentation, patch management for known vulnerabilities, email filtering, and incident response plans specifically addressing ransomware scenarios.
+Ground Truth: Protection strategies include maintaining tested offline backups, implementing robust email filtering, keeping systems patched, deploying endpoint protection, segmenting networks, training employees on phishing recognition, and having tested incident response procedures.
+--------------------------------------------------

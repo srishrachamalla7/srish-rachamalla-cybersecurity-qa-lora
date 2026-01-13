@@ -1,0 +1,58 @@
+Training Configuration
+======================
+Model: meta-llama/Llama-3.2-1B-Instruct
+Dataset: AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.0
+Hardware: Google Colab T4 GPU (15GB VRAM)
+Quantization: 4-bit (NF4)
+
+LoRA Configuration
+==================
+Rank (r): 32
+Alpha: 64
+Dropout: 0.05
+Target Modules: q_proj, v_proj, k_proj, o_proj, gate_proj, up_proj, down_proj
+
+Training Parameters
+===================
+Batch Size: 2
+Gradient Accumulation: 4
+Effective Batch Size: 8
+Learning Rate: 1e-4
+Max Steps: 200
+Warmup Steps: 20
+Optimizer: paged_adamw_8bit
+FP16: True
+
+Dataset Split
+=============
+Training Samples: 2500
+Validation Samples: 100
+Total Dataset Size: 4000+ samples
+Train/Val Split: 80/20
+
+Model Parameters
+================
+trainable params: 22,544,384 || all params: 1,258,358,784 || trainable%: 1.7916
+
+Training Progress
+=================
+Step	Training Loss
+20	2.7315
+40	1.2882
+60	1.1680
+80	1.1185
+100	1.0724
+120	1.0441
+140	1.0182
+160	0.9706
+180	0.9771
+200	0.9478
+
+Training Time: ~10 minutes on T4 GPU
+
+Observations
+============
+- Loss decreased steadily from 2.73 to 0.95
+- No significant overfitting observed (steady decrease)
+- Model converged well within 200 steps
+- 4-bit quantization allowed training on free T4 GPU

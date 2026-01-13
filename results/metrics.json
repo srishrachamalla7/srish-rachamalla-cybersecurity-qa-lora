@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "rouge1": 0.1661,
+    "rouge2": 0.0373,
+    "rougeL": 0.0921
+  },
+  "fine_tuned": {
+    "rouge1": 0.2382,
+    "rouge2": 0.0801,
+    "rougeL": 0.1394
+  },
+  "improvement": {
+    "rouge1": 0.0721,
+    "rouge2": 0.0428,
+    "rougeL": 0.0473
+  },
+  "training_info": {
+    "trainable_params": 22544384,
+    "total_params": 1258358784,
+    "trainable_percent": 1.7916,
+    "final_train_loss": 0.9478
+  }
+}
